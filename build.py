@@ -9,9 +9,10 @@
 import pathlib
 
 ROOT = pathlib.Path(__file__).parent
-ISSUE = "001"
-DATE_ZH, DATE_EN = "2026-12-24", "Dec 24, 2026"
-CHECKED_ZH, CHECKED_EN = "12 月 22–23 日", "Dec 22–23"
+SITE = "https://deal-radar-8up.pages.dev"
+ISSUE = "002"
+DATE_ZH, DATE_EN = "2026-12-25", "Dec 25, 2026"
+CHECKED_ZH, CHECKED_EN = "12 月 25 日", "Dec 25"
 
 CATEGORIES = [
     ("ai", "AI 工具", "AI Tools"),
@@ -47,10 +48,10 @@ DEALS = [
          badge_zh="年费 5 折", badge_en="50% off annual", sub_zh="翻译工具", sub_en="Translation",
          why_zh="双语阅读刚需工具，双旦年费限时 5 折，新老会员同享，中文用户最值得看的一条。",
          why_en="A must-have for bilingual reading. Holiday annual plans at 50% off, for new and existing members.",
-         price_zh="5 折", price_en="50% off", was_zh="年费", was_en="annual",
-         caveat_zh="注意：活动至 2027-01-03，以官网结算价为准。", caveat_en="Caveat: runs to Jan 3, 2027; confirm at checkout.",
+         price_zh="¥411.6/年起", price_en="¥411.6/yr+", was_zh="¥828/年", was_en="¥828/yr",
+         caveat_zh="注意：Pro 首年 ¥411.6，第二年起 ¥588；Max 首年 ¥1119.3，第二年起 ¥1599。活动至 2027-01-03，以官网结算价为准。", caveat_en="Caveat: Pro ¥411.6 first year, then ¥588; Max ¥1119.3, then ¥1599. Runs to Jan 3, 2027; confirm at checkout.",
          meta_zh="截止 2027-01-03", meta_en="Ends Jan 3, 2027",
-         src="https://www.instagram.com/p/DhQbpuiMPRB/"),
+         src="https://immersivetranslate.com/zh-Hans/pricing"),
     dict(name="Zapier Professional", ends="2026-12-31", cat="office", typ="free", score=88, pick=True,
          badge_zh="免费试用", badge_en="Free trial", sub_zh="自动化", sub_en="Automation",
          why_zh="12 月内免费账号可领 14 天 Professional 试用，适合把积压的自动化流程一次搭完。",
@@ -60,22 +61,22 @@ DEALS = [
          caveat_en="Caveat: start by Dec 31; no charge at the end per official terms.",
          meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
          src="https://dealcredo.com/guides/ai-new-year-sales/"),
-    dict(name="Kling AI Standard", cat="ai", typ="first", score=85,
+    dict(name="Kling AI Standard", ends="2026-12-31", cat="ai", typ="first", score=85,
          badge_zh="-30% 首月", badge_en="-30% first month", sub_zh="AI 视频", sub_en="AI Video",
          why_zh="国产 AI 视频的全球定价窗口，首月 $6.99 试生成质量，比直接年付稳妥。",
          why_en="A global pricing window on a leading AI video model — test generation quality for $6.99 before committing annually.",
          price="$6.99", was_zh="$10/月", was_en="$10/mo",
          caveat_zh="注意：仅首月优惠，Pro 首月 $25.99（原 $37）。", caveat_en="Caveat: first month only; Pro is $25.99 (was $37).",
-         meta_zh="年末活动", meta_en="Year-end offer",
+         meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
          src="https://www.subcosts.com/guides/christmas-2026-ai-creative-saas-subscription-hot-deals"),
-    dict(name="Synthesia Starter", cat="ai", typ="first", score=82,
+    dict(name="Synthesia Starter", ends="2027-01-11", cat="ai", typ="first", score=82,
          badge_zh="首月特价", badge_en="First-month deal", sub_zh="AI 数字人", sub_en="AI Avatars",
          why_zh="企业培训、产品讲解类视频的数字人方案，首月 $9 足够验证是否适合你的场景。",
          why_en="Avatar video for training and product explainers — $9 for month one is enough to validate fit.",
          price="$9", was_zh="$19/月", was_en="$19/mo",
-         caveat_zh="注意：首月价，Pro 首月 $49（原 $89）。", caveat_en="Caveat: first-month pricing; Pro $49 (was $89).",
-         meta_zh="新年活动", meta_en="New Year offer",
-         src="https://dealcredo.com/guides/ai-new-year-sales/"),
+         caveat_zh="注意：仅新用户与免费版升级，首月后 Starter $19/月；Pro 首月 $49，之后 $89/月。", caveat_en="Caveat: new customers and free-plan upgrades only; Starter then $19/mo, Pro $49 first month then $89/mo.",
+         meta_zh="截止 2027-01-11", meta_en="Ends Jan 11, 2027",
+         src="https://www.synthesia.io/pricing"),
     dict(name="WP Reset", cat="dev", typ="lifetime", score=91,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="WordPress", sub_en="WordPress",
          why_zh="更新前一键快照回滚，AppSumo 上评价量最高的终身 deal 之一，站长刚需。",
@@ -108,6 +109,15 @@ DEALS = [
          caveat_zh="注意：「终身」指产品存续期，买前确认功能档位。", caveat_en="Caveat: \"lifetime\" means the product's lifetime; confirm the tier before buying.",
          meta_zh="AppSumo 在售", meta_en="Live on AppSumo",
          src="https://www.tooltester.com/ir/appsumo"),
+    dict(name="Webclaw", ends="2026-12-28", cat="dev", typ="lifetime", score=84,
+         badge_zh="一次买断", badge_en="Lifetime", sub_zh="网页抓取 API", sub_en="Web Scraping API",
+         why_zh="把任意网页转成干净 Markdown，经 API 与 MCP 直接喂给 AI 工具，省掉复制粘贴。",
+         why_en="Turns any web page into clean Markdown via API and MCP, feeding AI tools directly without copy-paste.",
+         price="$59", was_zh="一次付清", was_en="one-time",
+         caveat_zh="注意：评分 4.96/5 但仅 26 条评价，样本小；「终身」指产品存续期，本轮 12-28 截止。",
+         caveat_en="Caveat: rated 4.96/5 from only 26 reviews — small base. \"Lifetime\" means the product's lifetime; ends Dec 28.",
+         meta_zh="截止 2026-12-28", meta_en="Ends Dec 28, 2026",
+         src="https://findfahim.com/software-deals/appsumo-deals-ending-soon/"),
 ]
 
 def t(d, key, lang):
@@ -148,8 +158,16 @@ def render(lang):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{L('每日优惠雷达 · Deal Radar｜SaaS、软件与数字产品优惠精选','Deal Radar · 每日优惠雷达｜Daily SaaS, Software & Digital Product Deals')}</title>
 <meta name="description" content="{L('每天精选值得关注的 SaaS、软件、数字产品和限时优惠：今日重点、雷达信号榜、免费资源，标注价格、截止日与雷达分。','Daily curated SaaS, software, digital products and deals: editor picks, rankings and freebies, with prices, end dates and radar scores.')}">
-<link rel="alternate" hreflang="zh-CN" href="../zh/">
-<link rel="alternate" hreflang="en" href="../en/">
+<link rel="canonical" href="{SITE}/{lang}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{L('每日优惠雷达 · Deal Radar｜SaaS、软件与数字产品优惠精选','Deal Radar · 每日优惠雷达｜Daily SaaS, Software & Digital Product Deals')}">
+<meta property="og:description" content="{L('每天精选 SaaS、软件、数字产品和限时优惠：今日重点、雷达信号榜、免费资源，标注价格、截止日与雷达分。','Daily curated SaaS, software, digital products and deals: editor picks, rankings and freebies, with prices, end dates and radar scores.')}">
+<meta property="og:url" content="{SITE}/{lang}/">
+<meta property="og:locale" content="{'zh_CN' if zh else 'en_US'}">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="zh-CN" href="{SITE}/zh/">
+<link rel="alternate" hreflang="en" href="{SITE}/en/">
+<link rel="alternate" hreflang="x-default" href="{SITE}/">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -283,3 +301,11 @@ if __name__ == "__main__":
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(render(lang), encoding="utf-8")
         print(out, out.stat().st_size, "bytes")
+    urls = "".join(
+        f"  <url><loc>{SITE}{path}</loc><lastmod>{DATE_ZH}</lastmod></url>\n"
+        for path in ("/", "/zh/", "/en/"))
+    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + urls + "</urlset>\n")
+    (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    print(ROOT / "sitemap.xml", len(sitemap), "bytes")
