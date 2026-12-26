@@ -98,7 +98,7 @@ DEALS = [
          why_zh="把任意网页转成干净 Markdown，经 API 与 MCP 直接喂给 AI 工具，省掉复制粘贴。",
          why_en="Turns any web page into clean Markdown via API and MCP, feeding AI tools directly without copy-paste.",
          price="$59", was_zh="一次付清", was_en="one-time",
-         caveat_zh="注意：评分 4.9/5、38 条评价，样本仍小，样本小；「终身」指产品存续期，本轮 12-28 截止。",
+         caveat_zh="注意：评分 4.9/5、38 条评价，样本仍小；「终身」指产品存续期，本轮 12-28 截止。",
          caveat_en="Caveat: rated 4.9/5 from 38 reviews — still a small base. \"Lifetime\" means the product's lifetime; ends Dec 28.",
          meta_zh="截止 2026-12-28", meta_en="Ends Dec 28, 2026",
          src="https://findfahim.com/software-deals/appsumo-deals-ending-soon/"),
