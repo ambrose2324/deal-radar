@@ -10,9 +10,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).parent
 SITE = "https://deal-radar-8up.pages.dev"
-ISSUE = "002"
-DATE_ZH, DATE_EN = "2026-12-25", "Dec 25, 2026"
-CHECKED_ZH, CHECKED_EN = "12 月 25 日", "Dec 25"
+ISSUE = "003"
+DATE_ZH, DATE_EN = "2026-12-26", "Dec 26, 2026"
+CHECKED_ZH, CHECKED_EN = "12 月 26 日", "Dec 26"
 
 CATEGORIES = [
     ("ai", "AI 工具", "AI Tools"),
@@ -52,7 +52,15 @@ DEALS = [
          caveat_zh="注意：Pro 首年 ¥411.6，第二年起 ¥588；Max 首年 ¥1119.3，第二年起 ¥1599。活动至 2027-01-03，以官网结算价为准。", caveat_en="Caveat: Pro ¥411.6 first year, then ¥588; Max ¥1119.3, then ¥1599. Runs to Jan 3, 2027; confirm at checkout.",
          meta_zh="截止 2027-01-03", meta_en="Ends Jan 3, 2027",
          src="https://immersivetranslate.com/zh-Hans/pricing"),
-    dict(name="Zapier Professional", ends="2026-12-31", cat="office", typ="free", score=88, pick=True,
+    dict(name="Meshy Pro", ends="2026-12-31", cat="design", typ="coupon", score=89, pick=True,
+         badge_zh="首月 -70%", badge_en="-70% first month", sub_zh="AI 3D 建模", sub_en="AI 3D Models",
+         why_zh="文字或图片生成带贴图的 3D 模型，圣诞码 XMASGIFT70 首月 3 折，适合游戏与产品原型先试。",
+         why_en="Text or image to textured 3D models. Code XMASGIFT70 takes 70% off month one — good for game and product prototypes.",
+         price="$6", was_zh="$20/月", was_en="$20/mo",
+         caveat_zh="注意：仅新用户首月，结算输入 XMASGIFT70，之后恢复 $20/月；免费版每月 100 积分可先试。", caveat_en="Caveat: new customers, first month only with code XMASGIFT70, then $20/mo. Free plan has 100 credits/mo.",
+         meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
+         src="https://aiverso.net/compare/ai-christmas-deals"),
+    dict(name="Zapier Professional", ends="2026-12-31", cat="office", typ="free", score=88,
          badge_zh="免费试用", badge_en="Free trial", sub_zh="自动化", sub_en="Automation",
          why_zh="12 月内免费账号可领 14 天 Professional 试用，适合把积压的自动化流程一次搭完。",
          why_en="Free accounts can claim a 14-day Professional trial in December — enough to build out your backlog of automations.",
@@ -61,14 +69,6 @@ DEALS = [
          caveat_en="Caveat: start by Dec 31; no charge at the end per official terms.",
          meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
          src="https://dealcredo.com/guides/ai-new-year-sales/"),
-    dict(name="Kling AI Standard", ends="2026-12-31", cat="ai", typ="first", score=85,
-         badge_zh="-30% 首月", badge_en="-30% first month", sub_zh="AI 视频", sub_en="AI Video",
-         why_zh="国产 AI 视频的全球定价窗口，首月 $6.99 试生成质量，比直接年付稳妥。",
-         why_en="A global pricing window on a leading AI video model — test generation quality for $6.99 before committing annually.",
-         price="$6.99", was_zh="$10/月", was_en="$10/mo",
-         caveat_zh="注意：仅首月优惠，Pro 首月 $25.99（原 $37）。", caveat_en="Caveat: first month only; Pro is $25.99 (was $37).",
-         meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
-         src="https://www.subcosts.com/guides/christmas-2026-ai-creative-saas-subscription-hot-deals"),
     dict(name="Synthesia Starter", ends="2027-01-11", cat="ai", typ="first", score=82,
          badge_zh="首月特价", badge_en="First-month deal", sub_zh="AI 数字人", sub_en="AI Avatars",
          why_zh="企业培训、产品讲解类视频的数字人方案，首月 $9 足够验证是否适合你的场景。",
@@ -85,22 +85,6 @@ DEALS = [
          caveat_zh="评分 4.93/5（1,313 条评价），覆盖 5 个站点。", caveat_en="Rated 4.93/5 (1,313 reviews), covers 5 sites.",
          meta_zh="AppSumo 在售", meta_en="Live on AppSumo",
          src="https://thepromotes.com/best-appsumo-lifetime-deals/"),
-    dict(name="Nuwtonic", ends="2027-01-13", cat="marketing", typ="lifetime", score=86,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="SEO / AI 搜索", sub_en="SEO / AI Search",
-         why_zh="从 Search Console 数据给 SEO 修复建议，并追踪 AI 搜索可见度，对标 $99/月方案。",
-         why_en="SEO fixes from Search Console data plus AI search visibility tracking, matching a $99/mo plan.",
-         price="$69", was_zh="一次付清", was_en="one-time",
-         caveat_zh="注意：本轮 deal 截止 2027-01-13。", caveat_en="Caveat: this deal ends Jan 13, 2027.",
-         meta_zh="截止 2027-01-13", meta_en="Ends Jan 13, 2027",
-         src="https://thepromotes.com/best-appsumo-lifetime-deals/"),
-    dict(name="Reoon Email Verifier", cat="marketing", typ="lifetime", score=84,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="邮件验证", sub_en="Email Verification",
-         why_zh="邮件列表清洗 + 注册实时校验，做 newsletter 和出海获客的人用得上。",
-         why_en="Email list cleaning plus real-time sign-up checks — useful for newsletters and outbound.",
-         price="$79", was_zh="一次付清", was_en="one-time",
-         caveat_zh="评分 4.93/5（764 条评价），含额度以 deal 页为准。", caveat_en="Rated 4.93/5 (764 reviews); check included credits on the deal page.",
-         meta_zh="AppSumo 在售", meta_en="Live on AppSumo",
-         src="https://thepromotes.com/best-appsumo-lifetime-deals/"),
     dict(name="TidyCal", cat="office", typ="lifetime", score=87,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="预约排期", sub_en="Scheduling",
          why_zh="Calendly 的平替：预约、付费咨询、收款一站式，终身价不到订阅工具一年的零头。",
@@ -114,10 +98,26 @@ DEALS = [
          why_zh="把任意网页转成干净 Markdown，经 API 与 MCP 直接喂给 AI 工具，省掉复制粘贴。",
          why_en="Turns any web page into clean Markdown via API and MCP, feeding AI tools directly without copy-paste.",
          price="$59", was_zh="一次付清", was_en="one-time",
-         caveat_zh="注意：评分 4.96/5 但仅 26 条评价，样本小；「终身」指产品存续期，本轮 12-28 截止。",
-         caveat_en="Caveat: rated 4.96/5 from only 26 reviews — small base. \"Lifetime\" means the product's lifetime; ends Dec 28.",
+         caveat_zh="注意：评分 4.9/5、38 条评价，样本仍小，样本小；「终身」指产品存续期，本轮 12-28 截止。",
+         caveat_en="Caveat: rated 4.9/5 from 38 reviews — still a small base. \"Lifetime\" means the product's lifetime; ends Dec 28.",
          meta_zh="截止 2026-12-28", meta_en="Ends Dec 28, 2026",
          src="https://findfahim.com/software-deals/appsumo-deals-ending-soon/"),
+    dict(name="LeadOcean", cat="marketing", typ="lifetime", score=87,
+         badge_zh="一次买断", badge_en="Lifetime", sub_zh="B2B 线索数据", sub_en="B2B Lead Data",
+         why_zh="B2B 企业与联系人数据不限次搜索补全，可经 AI 工具调用，出海获客团队用得上。",
+         why_en="Unlimited B2B people and company search with enrichment, usable from AI tools — built for outbound teams.",
+         price="$49", was_zh="一次付清", was_en="one-time",
+         caveat_zh="评分 4.8/5（723 条评价）；注意：发送前先用邮件验证工具清洗名单，「终身」指产品存续期。", caveat_en="Rated 4.8/5 (723 reviews). Verify emails before sending; \"lifetime\" means the product's lifetime.",
+         meta_zh="AppSumo 在售", meta_en="Live on AppSumo",
+         src="https://www.ltdalternative.com/blog/new-lifetime-deals-2026-12-24/"),
+    dict(name="阿里云 ECS 经济型 e", ends="2026-12-30", name_en="Alibaba Cloud ECS (Economy e)", cat="cloud", typ="discount", score=88,
+         badge_zh="¥99/年", badge_en="¥99/yr", sub_zh="云服务器", sub_en="Cloud Server",
+         why_zh="2 核 2G 云服务器 99 元/年且续费同价锁至 2029-03-31，个人站与小工具托管成本压到最低档。",
+         why_en="A 2-core/2GB cloud server at ¥99/yr with renewal price locked to Mar 31, 2029 — minimal hosting cost for personal sites and tools.",
+         price_zh="¥99/年", price_en="¥99/yr", was_zh="续费同价", was_en="renewal locked",
+         caveat_zh="注意：活动至 2026-12-30，每实名主体限购 1 台；变更 CPU/内存/带宽/系统盘后续费同价资格失效。", caveat_en="Caveat: ends Dec 30, 2026; one per verified identity. Changing CPU/RAM/bandwidth/disk voids the renewal lock.",
+         meta_zh="截止 2026-12-30", meta_en="Ends Dec 30, 2026",
+         src="https://developer.aliyun.com/article/1804262"),
 ]
 
 def t(d, key, lang):
