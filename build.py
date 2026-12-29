@@ -10,9 +10,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).parent
 SITE = "https://deal-radar-8up.pages.dev"
-ISSUE = "005"
-DATE_ZH, DATE_EN = "2026-12-28", "Dec 28, 2026"
-CHECKED_ZH, CHECKED_EN = "12 月 28 日", "Dec 28"
+ISSUE = "006"
+DATE_ZH, DATE_EN = "2026-12-29", "Dec 29, 2026"
+CHECKED_ZH, CHECKED_EN = "12 月 29 日", "Dec 29"
 
 CATEGORIES = [
     ("ai", "AI 工具", "AI Tools"),
@@ -72,24 +72,6 @@ DEALS = [
          caveat_en="Caveat: sale ends Dec 30, 2026; one per verified identity. Changing CPU/RAM/bandwidth/disk voids the renewal lock.",
          meta_zh="截止 2026-12-30", meta_en="Ends Dec 30, 2026",
          src="https://developer.aliyun.com/article/1794987"),
-    dict(name="Webclaw", ends="2026-12-28", cat="dev", typ="lifetime", score=86,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="网页抓取 API", sub_en="Web Scraping API",
-         why_zh="把任意网页转成干净 Markdown 或 JSON，经 API 与 MCP 直接喂给 AI 工具，今天截止下架。",
-         why_en="Turns any web page into clean Markdown or JSON via API and MCP for AI tools. Leaves AppSumo today.",
-         price="$59", was_zh="$299", was_en="$299",
-         caveat_zh="注意：评分 4.9/5、39 条评价，样本仍小且厂商 2026 年新成立；「终身」指产品存续期，12-28 23:59（美中时间）截止。",
-         caveat_en="Caveat: rated 4.9/5 from 39 reviews; vendor founded in 2026. Lifetime means the product's lifetime; ends Dec 28, 11:59 pm Central.",
-         meta_zh="截止 2026-12-28", meta_en="Ends Dec 28, 2026",
-         src="https://appsumo.com/collections/ending-soon/?sort=_removed_"),
-    dict(name="Socialjuice", ends="2026-12-28", cat="marketing", typ="lifetime", score=84,
-         badge_zh="即将涨价", badge_en="Price rises soon", sub_zh="客户评价收集", sub_en="Testimonials",
-         why_zh="用链接收集客户视频与文字评价并展示到网站，替代 Senja 类订阅工具，12-28 中午（美中）涨价。",
-         why_en="Collect video and written testimonials via a link and display them on your site, replacing Senja-style subscriptions. Price rises Dec 28 noon Central.",
-         price="$59", was_zh="$348", was_en="$348",
-         caveat_zh="注意：评分 4.3/5（88 条评价），一档含 5 个工作区、每区 30 条视频；涨价后仍在售，「终身」指产品存续期。",
-         caveat_en="Caveat: rated 4.3/5 (88 reviews); tier 1 covers 5 workspaces with 30 videos each. Stays on sale after the rise; lifetime means the product's lifetime.",
-         meta_zh="12-28 涨价", meta_en="Rises Dec 28",
-         src="https://www.ltdalternative.com/blog/end-of-year-lifetime-deals/"),
     dict(name="Visby", ends="2027-01-04", cat="marketing", typ="lifetime", score=88,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI 品牌提及监测", sub_en="AI Brand Monitoring",
          why_zh="追踪 ChatGPT、Gemini、Claude 与 Google AI 概览如何提及你的品牌并对比竞品，补内容缺口。",
@@ -119,13 +101,31 @@ DEALS = [
          src="https://dealcredo.com/guides/ai-new-year-sales/"),
     dict(name="Buildin", ends="2026-12-29", cat="office", typ="lifetime", score=83,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI 工作区", sub_en="AI Workspace",
-         why_zh="Notion 式文档、数据库与项目工作区，还能从空间里卖付费内容，替代按席位订阅，明天截止。",
-         why_en="A Notion-style workspace for docs, databases and projects that can also sell paid content — without per-seat billing. Ends tomorrow.",
+         why_zh="Notion 式文档、数据库与项目工作区，还能从空间里卖付费内容，替代按席位订阅，今天截止。",
+         why_en="A Notion-style workspace for docs, databases and projects that can also sell paid content — without per-seat billing. Ends today.",
          price="$59", was_zh="$120", was_en="$120",
          caveat_zh="注意：评分 4.3/5（71 条评价），低于同类常见水平，下单前先看近期评价；「终身」指产品存续期，12-29 23:59（美中时间）截止。",
          caveat_en="Caveat: rated 4.3/5 (71 reviews), below typical peers — read recent reviews first. Lifetime means the product's lifetime; ends Dec 29, 11:59 pm Central.",
          meta_zh="截止 2026-12-29", meta_en="Ends Dec 29, 2026",
          src="https://www.ltdalternative.com/blog/end-of-year-lifetime-deals/"),
+    dict(name="Higgsfield Plus", ends="2026-12-30", cat="ai", typ="discount", score=87,
+         badge_zh="年付低至 -69%", badge_en="Up to -69% yearly", sub_zh="AI 视频", sub_en="AI Video",
+         why_zh="新年活动年付 Plus 折合 $30/月，AI 视频生成量大的创作者可锁定一年，倒计时到 12-30 午夜 UTC。",
+         why_en="New Year sale: Plus at $30/mo billed yearly for heavy AI video creators. Countdown runs to midnight UTC on Dec 30.",
+         price_zh="$30/月·年付", price_en="$30/mo yearly", was_zh="标价 $708/年", was_en="list $708/yr",
+         caveat_zh="注意：首年 $360，续费恢复标价（$708/年）；其倒计时常被延期，下单前以官网结算页为准，未用积分时 7 天内可退。",
+         caveat_en="Caveat: $360 first year, renews at list ($708/yr). Its countdowns are often extended — confirm at checkout. Refund within 7 days if no credits used.",
+         meta_zh="截止 2026-12-30", meta_en="Ends Dec 30, 2026",
+         src="https://aliteq.com/ai-new-year-deals"),
+    dict(name="Nuwtonic", ends="2027-01-13", cat="marketing", typ="lifetime", score=88,
+         badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI SEO 与可见度", sub_en="AI SEO & Visibility",
+         why_zh="接 Search Console 给 SEO 修复清单，并追踪 ChatGPT、Gemini 是否提及你的站点，一档对应 $99/月 Bronze 档。",
+         why_en="Turns Search Console data into SEO fixes and tracks whether ChatGPT and Gemini cite your site. Tier 1 matches the $99/mo Bronze plan.",
+         price="$69", was_zh="$99/月", was_en="$99/mo",
+         caveat_zh="注意：评分 4.9/5（237 条评价）；一档限 1 个域名、每月 1200 积分，厂商 2025 年成立，「终身」指产品存续期，2027-01-13 截止。",
+         caveat_en="Caveat: rated 4.9/5 (237 reviews); tier 1 is 1 domain with 1,200 credits/mo. Vendor founded 2025; lifetime means the product's lifetime; ends Jan 13, 2027.",
+         meta_zh="截止 2027-01-13", meta_en="Ends Jan 13, 2027",
+         src="https://basantkshaw.com/wp-lifetime-deals/"),
 ]
 
 def t(d, key, lang):
