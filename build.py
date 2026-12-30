@@ -10,9 +10,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).parent
 SITE = "https://deal-radar-8up.pages.dev"
-ISSUE = "006"
-DATE_ZH, DATE_EN = "2026-12-29", "Dec 29, 2026"
-CHECKED_ZH, CHECKED_EN = "12 月 29 日", "Dec 29"
+ISSUE = "007"
+DATE_ZH, DATE_EN = "2026-12-30", "Dec 30, 2026"
+CHECKED_ZH, CHECKED_EN = "12 月 30 日", "Dec 30"
 
 CATEGORIES = [
     ("ai", "AI 工具", "AI Tools"),
@@ -65,8 +65,8 @@ DEALS = [
          src="https://aiverso.net/compare/ai-christmas-deals"),
     dict(name="阿里云 ECS 经济型 e", ends="2026-12-30", name_en="Alibaba Cloud ECS (Economy e)", cat="cloud", typ="discount", score=88, pick=True,
          badge_zh="¥99/年", badge_en="¥99/yr", sub_zh="云服务器", sub_en="Cloud Server",
-         why_zh="2 核 2G 云服务器 99 元/年且续费同价锁至 2029-03-31，个人站与小工具托管成本压到最低档。",
-         why_en="A 2-core/2GB cloud server at ¥99/yr with renewal price locked to Mar 31, 2029 — minimal hosting cost for personal sites and tools.",
+         why_zh="2 核 2G 云服务器 99 元/年且续费同价锁至 2029-03-31，个人站与小工具托管成本压到最低档，今天截止。",
+         why_en="A 2-core/2GB cloud server at ¥99/yr with renewal price locked to Mar 31, 2029 — minimal hosting cost for personal sites and tools. Ends today.",
          price_zh="¥99/年", price_en="¥99/yr", was_zh="续费同价", was_en="renewal locked",
          caveat_zh="注意：双十二活动至 2026-12-30，每实名主体限购 1 台；变更 CPU/内存/带宽/系统盘后续费同价资格失效。",
          caveat_en="Caveat: sale ends Dec 30, 2026; one per verified identity. Changing CPU/RAM/bandwidth/disk voids the renewal lock.",
@@ -99,24 +99,6 @@ DEALS = [
          caveat_en="Caveat: start by Dec 31; no charge at the end per official terms.",
          meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
          src="https://dealcredo.com/guides/ai-new-year-sales/"),
-    dict(name="Buildin", ends="2026-12-29", cat="office", typ="lifetime", score=83,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI 工作区", sub_en="AI Workspace",
-         why_zh="Notion 式文档、数据库与项目工作区，还能从空间里卖付费内容，替代按席位订阅，今天截止。",
-         why_en="A Notion-style workspace for docs, databases and projects that can also sell paid content — without per-seat billing. Ends today.",
-         price="$59", was_zh="$120", was_en="$120",
-         caveat_zh="注意：评分 4.3/5（71 条评价），低于同类常见水平，下单前先看近期评价；「终身」指产品存续期，12-29 23:59（美中时间）截止。",
-         caveat_en="Caveat: rated 4.3/5 (71 reviews), below typical peers — read recent reviews first. Lifetime means the product's lifetime; ends Dec 29, 11:59 pm Central.",
-         meta_zh="截止 2026-12-29", meta_en="Ends Dec 29, 2026",
-         src="https://www.ltdalternative.com/blog/end-of-year-lifetime-deals/"),
-    dict(name="Higgsfield Plus", ends="2026-12-30", cat="ai", typ="discount", score=87,
-         badge_zh="年付低至 -69%", badge_en="Up to -69% yearly", sub_zh="AI 视频", sub_en="AI Video",
-         why_zh="新年活动年付 Plus 折合 $30/月，AI 视频生成量大的创作者可锁定一年，倒计时到 12-30 午夜 UTC。",
-         why_en="New Year sale: Plus at $30/mo billed yearly for heavy AI video creators. Countdown runs to midnight UTC on Dec 30.",
-         price_zh="$30/月·年付", price_en="$30/mo yearly", was_zh="标价 $708/年", was_en="list $708/yr",
-         caveat_zh="注意：首年 $360，续费恢复标价（$708/年）；其倒计时常被延期，下单前以官网结算页为准，未用积分时 7 天内可退。",
-         caveat_en="Caveat: $360 first year, renews at list ($708/yr). Its countdowns are often extended — confirm at checkout. Refund within 7 days if no credits used.",
-         meta_zh="截止 2026-12-30", meta_en="Ends Dec 30, 2026",
-         src="https://aliteq.com/ai-new-year-deals"),
     dict(name="Nuwtonic", ends="2027-01-13", cat="marketing", typ="lifetime", score=88,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI SEO 与可见度", sub_en="AI SEO & Visibility",
          why_zh="接 Search Console 给 SEO 修复清单，并追踪 ChatGPT、Gemini 是否提及你的站点，一档对应 $99/月 Bronze 档。",
@@ -126,6 +108,24 @@ DEALS = [
          caveat_en="Caveat: rated 4.9/5 (237 reviews); tier 1 is 1 domain with 1,200 credits/mo. Vendor founded 2025; lifetime means the product's lifetime; ends Jan 13, 2027.",
          meta_zh="截止 2027-01-13", meta_en="Ends Jan 13, 2027",
          src="https://basantkshaw.com/wp-lifetime-deals/"),
+    dict(name="Boost.space AgentOS", ends="2026-12-31", cat="office", typ="lifetime", score=86,
+         badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI Agent 自动化", sub_en="AI Agents",
+         why_zh="让 AI Agent 在你授权的 Shopify、Google、Microsoft、Slack 账号里执行任务，每个 Agent 能碰哪个账号由你定，适合已在用 Zapier/Make 的团队。",
+         why_en="AI agents that act in your Shopify, Google, Microsoft and Slack accounts, with you choosing which account each agent can touch. Suits teams already automating with Zapier or Make.",
+         price="$89", was_zh="$299", was_en="$299",
+         caveat_zh="注意：评分 4.6/5（55 条评价），搭建需要时间；「终身」指产品存续期，12-31 23:59（美中时间）截止。",
+         caveat_en="Caveat: rated 4.6/5 (55 reviews); setup takes time. Lifetime means the product's lifetime; ends Dec 31, 11:59 pm Central.",
+         meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
+         src="https://www.ltdalternative.com/blog/end-of-year-lifetime-deals/"),
+    dict(name="Synthesia Starter / Pro", ends="2027-01-11", cat="ai", typ="first", score=87,
+         badge_zh="首月特价", badge_en="First-month deal", sub_zh="AI 数字人视频", sub_en="AI Avatar Video",
+         why_zh="新年活动首个账期降价：Starter 首月 $9、Pro 首月 $49，培训、入职与内部沟通视频可先低价试一个月。",
+         why_en="New Year offer cuts the first billing period: Starter $9 and Pro $49 for month one — a cheap way to test training and internal comms video.",
+         price="$9", was_zh="$19/月", was_en="$19/mo",
+         caveat_zh="注意：仅新用户/免费版升级、仅首个账期，之后 Starter $19/月、Pro $89/月；官网横幅与价格卡不一致，下单前以结算总价为准，2027-01-11 10:00 GMT 截止。",
+         caveat_en="Caveat: new customers and free-plan upgrades, first period only, then Starter $19/mo and Pro $89/mo. The site banner and price cards disagree — confirm the checkout total. Ends Jan 11, 2027, 10:00 GMT.",
+         meta_zh="截止 2027-01-11", meta_en="Ends Jan 11, 2027",
+         src="https://picklime.com/guides/christmas-and-new-year-ai-deals"),
 ]
 
 def t(d, key, lang):
