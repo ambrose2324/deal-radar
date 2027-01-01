@@ -10,9 +10,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).parent
 SITE = "https://deal-radar-8up.pages.dev"
-ISSUE = "008"
-DATE_ZH, DATE_EN = "2026-12-31", "Dec 31, 2026"
-CHECKED_ZH, CHECKED_EN = "12 月 31 日", "Dec 31"
+ISSUE = "009"
+DATE_ZH, DATE_EN = "2027-01-01", "Jan 1, 2027"
+CHECKED_ZH, CHECKED_EN = "1 月 1 日", "Jan 1"
 
 CATEGORIES = [
     ("ai", "AI 工具", "AI Tools"),
@@ -59,46 +59,19 @@ DEALS = [
          why_zh="追踪 ChatGPT、Gemini、Claude 与 Google AI 概览如何提及你的品牌并对比竞品，补内容缺口。",
          why_en="Tracks how ChatGPT, Gemini, Claude and Google AI Overviews mention your brand versus competitors, and lists content gaps to fix.",
          price="$79", was_zh="$958", was_en="$958",
-         caveat_zh="评分 4.9/5（256 条评价）；注意：一档只监测 ChatGPT，Gemini/Claude 需二档 $179；「终身」指产品存续期，2027-01-04 23:59（美中时间）截止。",
-         caveat_en="Rated 4.9/5 (256 reviews). Tier 1 watches ChatGPT only; Gemini/Claude start at Tier 2 ($179). Lifetime means the product's lifetime; ends Jan 4, 2027, 11:59 pm Central.",
+         caveat_zh="评分 4.9/5（257 条评价）；注意：一档只监测 ChatGPT，Gemini/Claude 需二档 $179；「终身」指产品存续期，2027-01-04 23:59（美中时间）截止。",
+         caveat_en="Rated 4.9/5 (257 reviews). Tier 1 watches ChatGPT only; Gemini/Claude start at Tier 2 ($179). Lifetime means the product's lifetime; ends Jan 4, 2027, 11:59 pm Central.",
          meta_zh="截止 2027-01-04", meta_en="Ends Jan 4, 2027",
          src="https://www.ltdalternative.com/blog/end-of-year-lifetime-deals/"),
-    dict(name="MagicCanvas", ends="2026-12-31", cat="ai", typ="lifetime", score=82,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI 图文视频生成", sub_en="AI Image & Video",
-         why_zh="一个画布调用 Veo、Seedance、Wan 等 16+ 模型生成图片与视频，适合多模型比稿的创作者。",
-         why_en="One canvas for image and video generation across 16+ models including Veo, Seedance and Wan — handy for comparing outputs.",
-         price="$59", was_zh="$199", was_en="$199",
-         caveat_zh="注意：评分 4.2/5（25 条评价），买前核对各档生成额度；「终身」指产品存续期，12-31 截止。",
-         caveat_en="Caveat: rated 4.2/5 (25 reviews); check each tier's generation limits. Lifetime means the product's lifetime; ends Dec 31.",
-         meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
-         src="https://appsumo.com/collections/ending-soon/?sort=_removed_"),
-    dict(name="Zapier Professional", ends="2026-12-31", cat="office", typ="free", score=85,
-         badge_zh="免费试用", badge_en="Free trial", sub_zh="自动化", sub_en="Automation",
-         why_zh="12 月内免费账号可领 14 天 Professional 试用，适合把积压的自动化流程一次搭完。",
-         why_en="Free accounts can claim a 14-day Professional trial in December — enough to build out your backlog of automations.",
-         price="$0", was_zh="14 天", was_en="14 days",
-         caveat_zh="注意：试用须在今天 12-31 前开始，结束不自动扣费（以官方说明为准）。",
-         caveat_en="Caveat: start today, Dec 31; no charge at the end per official terms.",
-         meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
-         src="https://dealcredo.com/guides/ai-new-year-sales/"),
     dict(name="Nuwtonic", ends="2027-01-13", cat="marketing", typ="lifetime", score=88,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI SEO 与可见度", sub_en="AI SEO & Visibility",
          why_zh="接 Search Console 给 SEO 修复清单，并追踪 ChatGPT、Gemini 是否提及你的站点，一档对应 $99/月 Bronze 档。",
          why_en="Turns Search Console data into SEO fixes and tracks whether ChatGPT and Gemini cite your site. Tier 1 matches the $99/mo Bronze plan.",
          price="$69", was_zh="$99/月", was_en="$99/mo",
-         caveat_zh="注意：评分 4.9/5（239 条评价）；一档限 1 个域名、每月 1200 积分，厂商 2025 年成立，「终身」指产品存续期，2027-01-13 截止。",
-         caveat_en="Caveat: rated 4.9/5 (239 reviews); tier 1 is 1 domain with 1,200 credits/mo. Vendor founded 2025; lifetime means the product's lifetime; ends Jan 13, 2027.",
+         caveat_zh="注意：评分 4.9/5（241 条评价）；一档限 1 个域名、每月 1200 积分，厂商 2025 年成立，「终身」指产品存续期，2027-01-13 截止。",
+         caveat_en="Caveat: rated 4.9/5 (241 reviews); tier 1 is 1 domain with 1,200 credits/mo. Vendor founded 2025; lifetime means the product's lifetime; ends Jan 13, 2027.",
          meta_zh="截止 2027-01-13", meta_en="Ends Jan 13, 2027",
          src="https://basantkshaw.com/wp-lifetime-deals/"),
-    dict(name="Boost.space AgentOS", ends="2026-12-31", cat="office", typ="lifetime", score=86,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI Agent 自动化", sub_en="AI Agents",
-         why_zh="让 AI Agent 在你授权的 Shopify、Google、Microsoft、Slack 账号里执行任务，每个 Agent 能碰哪个账号由你定，适合已在用 Zapier/Make 的团队。",
-         why_en="AI agents that act in your Shopify, Google, Microsoft and Slack accounts, with you choosing which account each agent can touch. Suits teams already automating with Zapier or Make.",
-         price="$89", was_zh="$299", was_en="$299",
-         caveat_zh="注意：评分 4.6/5（55 条评价），搭建需要时间；「终身」指产品存续期，12-31 23:59（美中时间）截止。",
-         caveat_en="Caveat: rated 4.6/5 (55 reviews); setup takes time. Lifetime means the product's lifetime; ends Dec 31, 11:59 pm Central.",
-         meta_zh="截止 2026-12-31", meta_en="Ends Dec 31, 2026",
-         src="https://www.ltdalternative.com/blog/end-of-year-lifetime-deals/"),
     dict(name="Synthesia Starter / Pro", ends="2027-01-11", cat="ai", typ="first", score=87,
          badge_zh="首月特价", badge_en="First-month deal", sub_zh="AI 数字人视频", sub_en="AI Avatar Video",
          why_zh="新年活动首个账期降价：Starter 首月 $9、Pro 首月 $49，培训、入职与内部沟通视频可先低价试一个月。",
@@ -110,11 +83,11 @@ DEALS = [
          src="https://picklime.com/guides/christmas-and-new-year-ai-deals"),
     dict(name="Livid", ends="2027-01-01", cat="design", typ="lifetime", score=90, pick=True,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="视频托管", sub_en="Video Hosting",
-         why_zh="无广告视频托管与自有配色播放器，可从 Vimeo 迁移整个库；AppSumo 年度精选返场，明天中午截止。",
-         why_en="Ad-free video hosting with a player in your own colors and a Vimeo migration tool. Back for AppSumo Tools of the Year, closing tomorrow at noon Central.",
+         why_zh="无广告视频托管与自有配色播放器，可从 Vimeo 迁移整个库；AppSumo 年度精选返场，今天中午（美中时间）截止，北京时间 1 月 2 日凌晨 2 点。",
+         why_en="Ad-free video hosting with a player in your own colors and a Vimeo migration tool. Back for AppSumo Tools of the Year, closing today at noon Central.",
          price="$39", was_zh="$120/年", was_en="$120/yr",
-         caveat_zh="注意：评分 4.9/5（63 条评价）；一档 200GB 存储、每月 1TB 带宽、最高 1080p，自有 Logo 需二档 $119；厂商 2026 年成立，请自留视频副本；「终身」指产品存续期，2027-01-01 12:00（美中时间）截止。",
-         caveat_en="Caveat: rated 4.9/5 (63 reviews); tier 1 is 200GB storage, 1TB/mo bandwidth, 1080p max, own logo needs Tier 2 ($119). Vendor founded in 2026 — keep your own copies. Lifetime means the product's lifetime; ends Jan 1, 2027, noon Central.",
+         caveat_zh="注意：评分 4.9/5（64 条评价）；一档 200GB 存储、每月 1TB 带宽、最高 1080p，自有 Logo 需二档 $119；厂商 2026 年成立，请自留视频副本；「终身」指产品存续期，2027-01-01 12:00（美中时间）截止。",
+         caveat_en="Caveat: rated 4.9/5 (64 reviews); tier 1 is 200GB storage, 1TB/mo bandwidth, 1080p max, own logo needs Tier 2 ($119). Vendor founded in 2026 — keep your own copies. Lifetime means the product's lifetime; ends Jan 1, 2027, noon Central.",
          meta_zh="截止 2027-01-01", meta_en="Ends Jan 1, 2027",
          src="https://www.ltdalternative.com/blog/new-year-lifetime-deals/"),
     dict(name="Acti", ends="2027-01-01", cat="productivity", typ="lifetime", score=88,
@@ -122,10 +95,37 @@ DEALS = [
          why_zh="手机 AI 键盘：语音听写、翻译、改写并在 300+ 应用里执行动作，适合重度移动输入用户。",
          why_en="An AI phone keyboard for dictation, translation, rewriting and actions across 300+ apps — for heavy mobile typists.",
          price="$59", was_zh="$299", was_en="$299",
-         caveat_zh="注意：评分 4.9/5（218 条评价）；一档每月 1000 AI 积分，部分功能仍在测试；第三方键盘会接触输入内容，敏感输入请谨慎；「终身」指产品存续期，公开销售 2027-01-01 12:00（美中时间）截止。",
-         caveat_en="Caveat: rated 4.9/5 (218 reviews); tier 1 includes 1,000 AI credits/mo and some features are in beta. A third-party keyboard sees what you type — take care with sensitive input. Lifetime means the product's lifetime; public access ends Jan 1, 2027, noon Central.",
+         caveat_zh="注意：评分 4.9/5（219 条评价）；一档每月 1000 AI 积分，部分功能仍在测试；第三方键盘会接触输入内容，敏感输入请谨慎；「终身」指产品存续期，公开销售 2027-01-01 12:00（美中时间，北京时间 1 月 2 日凌晨 2 点）截止。",
+         caveat_en="Caveat: rated 4.9/5 (219 reviews); tier 1 includes 1,000 AI credits/mo and some features are in beta. A third-party keyboard sees what you type — take care with sensitive input. Lifetime means the product's lifetime; public access ends Jan 1, 2027, noon Central.",
          meta_zh="截止 2027-01-01", meta_en="Ends Jan 1, 2027",
          src="https://www.ltdalternative.com/blog/new-year-lifetime-deals/"),
+    dict(name="invideo Max", ends="2027-01-02", cat="ai", typ="discount", score=86,
+         badge_zh="首年最高 -75%", badge_en="Up to -75% first year", sub_zh="AI 视频生成", sub_en="AI Video",
+         why_zh="用脚本生成视频，年付首年 Max 档折算 $37/月（原 $150/月），Plus 档 $30/月（原 $60/月），适合高频做短视频的团队。",
+         why_en="Script-to-video generation. On yearly billing, Max works out to $37/mo for the first year (was $150/mo) and Plus $30/mo (was $60/mo).",
+         price_zh="$37/月（年付）", price_en="$37/mo billed yearly", was_zh="$150/月", was_en="$150/mo",
+         caveat_zh="注意：仅首年、年付一次性付清，Max 首年约 $450、续费 $1800/年，续费前务必设提醒；活动至 2027-01-02 08:15 UTC（北京时间 16:15），以结算页为准。",
+         caveat_en="Caveat: first year only, paid yearly upfront. Max is about $450 for year one, then $1,800/yr — set a renewal reminder. Ends Jan 2, 2027, 08:15 UTC; confirm at checkout.",
+         meta_zh="截止 2027-01-02", meta_en="Ends Jan 2, 2027",
+         src="https://aliteq.com/ai-new-year-deals"),
+    dict(name="Triplo AI", ends="2027-01-05", cat="productivity", typ="lifetime", score=87,
+         badge_zh="一次买断", badge_en="Lifetime", sub_zh="全应用 AI 助手", sub_en="AI Assistant Anywhere",
+         why_zh="在任意应用里用快捷键唤出 AI 改写、回复与搜索，可自选模型，适合在多个软件间写作的人。",
+         why_en="Call an AI assistant with a hotkey in any app for rewrites, replies and search, with your choice of model — for people who write across many apps.",
+         price="$79", was_zh="$102", was_en="$102",
+         caveat_zh="注意：评分 4.8/5（146 条评价）；一档限 1 台设备、每月 200 万 AI tokens，Agent 与知识库功能需三档 $349；「终身」指产品存续期，2027-01-05 23:59（美中时间）截止。",
+         caveat_en="Caveat: rated 4.8/5 (146 reviews); tier 1 is 1 device with 2M AI tokens/mo, agents and knowledge bases need Tier 3 ($349). Lifetime means the product's lifetime; ends Jan 5, 2027, 11:59 pm Central.",
+         meta_zh="截止 2027-01-05", meta_en="Ends Jan 5, 2027",
+         src="https://www.ltdalternative.com/blog/new-year-lifetime-deals/"),
+    dict(name="Coursera Plus", ends="2027-02-02", cat="learning", typ="discount", score=89,
+         badge_zh="首年 5 折", badge_en="50% off first year", sub_zh="在线课程订阅", sub_en="Online Courses",
+         why_zh="新年活动首年 $199（原 $399/年），覆盖 10000+ 课程与职业证书，适合把 2027 年的学习计划一次订满。",
+         why_en="New Year offer: $199 for the first year (was $399/yr) covering 10,000+ courses and professional certificates — a full year of learning in one subscription.",
+         price_zh="$199/年", price_en="$199/yr", was_zh="$399/年", was_en="$399/yr",
+         caveat_zh="注意：仅新订阅用户、每人一次，年付一次性付清；到期自动续费 $399/年（另加税费），不续请提前取消；2027-02-02 23:59 UTC 前领取。",
+         caveat_en="Caveat: new subscribers only, one per person, billed yearly upfront. Auto-renews at $399/yr plus taxes unless cancelled. Claim by Feb 2, 2027, 11:59 pm UTC.",
+         meta_zh="截止 2027-02-02", meta_en="Ends Feb 2, 2027",
+         src="https://www.coursera.org/courseraplus?linkId=1058822651"),
 ]
 
 def t(d, key, lang):
@@ -254,7 +254,7 @@ def render(lang):
 <footer><div class="wrap">
 <div class="cols"><div><b>{L('每日优惠雷达 · Deal Radar','Deal Radar · 每日优惠雷达')}</b><br>{L('今日重点 · 新品发现 · 雷达信号榜 · 免费专区','Picks · Discovery · Rankings · Freebies')}</div>
 <div><a href="../{other}/">{'English version' if zh else '中文版'}</a> · <a href="#today">{L('今日重点','Today\'s deals')}</a> · <a href="#ranking">{L('雷达信号榜','Rankings')}</a></div></div>
-<p class="disclaimer">{L(f'价格与活动信息核查于 2026 年 {CHECKED_ZH}，可能随时变化，请以商家页面为准。本站不销售任何产品，不构成购买建议。© 2026 Deal Radar 每日优惠雷达.', f'Prices checked {CHECKED_EN}, 2026 and may change anytime; the merchant page prevails. We sell nothing and this is not buying advice. © 2026 Deal Radar 每日优惠雷达.')}</p>
+<p class="disclaimer">{L(f'价格与活动信息核查于 2027 年 {CHECKED_ZH}，可能随时变化，请以商家页面为准。本站不销售任何产品，不构成购买建议。© 2027 Deal Radar 每日优惠雷达.', f'Prices checked {CHECKED_EN}, 2027 and may change anytime; the merchant page prevails. We sell nothing and this is not buying advice. © 2027 Deal Radar 每日优惠雷达.')}</p>
 </div></footer>
 <script>
 var state={{channel:'pick',cat:'all',type:'all'}};
