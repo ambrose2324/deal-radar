@@ -10,9 +10,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).parent
 SITE = "https://deal-radar-8up.pages.dev"
-ISSUE = "009"
-DATE_ZH, DATE_EN = "2027-01-01", "Jan 1, 2027"
-CHECKED_ZH, CHECKED_EN = "1 月 1 日", "Jan 1"
+ISSUE = "010"
+DATE_ZH, DATE_EN = "2027-01-02", "Jan 2, 2027"
+CHECKED_ZH, CHECKED_EN = "1 月 2 日", "Jan 2"
 
 CATEGORIES = [
     ("ai", "AI 工具", "AI Tools"),
@@ -68,8 +68,8 @@ DEALS = [
          why_zh="接 Search Console 给 SEO 修复清单，并追踪 ChatGPT、Gemini 是否提及你的站点，一档对应 $99/月 Bronze 档。",
          why_en="Turns Search Console data into SEO fixes and tracks whether ChatGPT and Gemini cite your site. Tier 1 matches the $99/mo Bronze plan.",
          price="$69", was_zh="$99/月", was_en="$99/mo",
-         caveat_zh="注意：评分 4.9/5（241 条评价）；一档限 1 个域名、每月 1200 积分，厂商 2025 年成立，「终身」指产品存续期，2027-01-13 截止。",
-         caveat_en="Caveat: rated 4.9/5 (241 reviews); tier 1 is 1 domain with 1,200 credits/mo. Vendor founded 2025; lifetime means the product's lifetime; ends Jan 13, 2027.",
+         caveat_zh="注意：评分 4.9/5（244 条评价）；一档限 1 个域名、每月 1200 积分，厂商 2025 年成立，「终身」指产品存续期，2027-01-13 截止。",
+         caveat_en="Caveat: rated 4.9/5 (244 reviews); tier 1 is 1 domain with 1,200 credits/mo. Vendor founded 2025; lifetime means the product's lifetime; ends Jan 13, 2027.",
          meta_zh="截止 2027-01-13", meta_en="Ends Jan 13, 2027",
          src="https://basantkshaw.com/wp-lifetime-deals/"),
     dict(name="Synthesia Starter / Pro", ends="2027-01-11", cat="ai", typ="first", score=87,
@@ -81,33 +81,6 @@ DEALS = [
          caveat_en="Caveat: new customers and free-plan upgrades, first period only, then Starter $19/mo and Pro $89/mo. The site banner and price cards disagree — confirm the checkout total. Ends Jan 11, 2027, 10:00 GMT.",
          meta_zh="截止 2027-01-11", meta_en="Ends Jan 11, 2027",
          src="https://picklime.com/guides/christmas-and-new-year-ai-deals"),
-    dict(name="Livid", ends="2027-01-01", cat="design", typ="lifetime", score=90, pick=True,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="视频托管", sub_en="Video Hosting",
-         why_zh="无广告视频托管与自有配色播放器，可从 Vimeo 迁移整个库；AppSumo 年度精选返场，今天中午（美中时间）截止，北京时间 1 月 2 日凌晨 2 点。",
-         why_en="Ad-free video hosting with a player in your own colors and a Vimeo migration tool. Back for AppSumo Tools of the Year, closing today at noon Central.",
-         price="$39", was_zh="$120/年", was_en="$120/yr",
-         caveat_zh="注意：评分 4.9/5（64 条评价）；一档 200GB 存储、每月 1TB 带宽、最高 1080p，自有 Logo 需二档 $119；厂商 2026 年成立，请自留视频副本；「终身」指产品存续期，2027-01-01 12:00（美中时间）截止。",
-         caveat_en="Caveat: rated 4.9/5 (64 reviews); tier 1 is 200GB storage, 1TB/mo bandwidth, 1080p max, own logo needs Tier 2 ($119). Vendor founded in 2026 — keep your own copies. Lifetime means the product's lifetime; ends Jan 1, 2027, noon Central.",
-         meta_zh="截止 2027-01-01", meta_en="Ends Jan 1, 2027",
-         src="https://www.ltdalternative.com/blog/new-year-lifetime-deals/"),
-    dict(name="Acti", ends="2027-01-01", cat="productivity", typ="lifetime", score=88,
-         badge_zh="一次买断", badge_en="Lifetime", sub_zh="AI 键盘", sub_en="AI Keyboard",
-         why_zh="手机 AI 键盘：语音听写、翻译、改写并在 300+ 应用里执行动作，适合重度移动输入用户。",
-         why_en="An AI phone keyboard for dictation, translation, rewriting and actions across 300+ apps — for heavy mobile typists.",
-         price="$59", was_zh="$299", was_en="$299",
-         caveat_zh="注意：评分 4.9/5（219 条评价）；一档每月 1000 AI 积分，部分功能仍在测试；第三方键盘会接触输入内容，敏感输入请谨慎；「终身」指产品存续期，公开销售 2027-01-01 12:00（美中时间，北京时间 1 月 2 日凌晨 2 点）截止。",
-         caveat_en="Caveat: rated 4.9/5 (219 reviews); tier 1 includes 1,000 AI credits/mo and some features are in beta. A third-party keyboard sees what you type — take care with sensitive input. Lifetime means the product's lifetime; public access ends Jan 1, 2027, noon Central.",
-         meta_zh="截止 2027-01-01", meta_en="Ends Jan 1, 2027",
-         src="https://www.ltdalternative.com/blog/new-year-lifetime-deals/"),
-    dict(name="invideo Max", ends="2027-01-02", cat="ai", typ="discount", score=86,
-         badge_zh="首年最高 -75%", badge_en="Up to -75% first year", sub_zh="AI 视频生成", sub_en="AI Video",
-         why_zh="用脚本生成视频，年付首年 Max 档折算 $37/月（原 $150/月），Plus 档 $30/月（原 $60/月），适合高频做短视频的团队。",
-         why_en="Script-to-video generation. On yearly billing, Max works out to $37/mo for the first year (was $150/mo) and Plus $30/mo (was $60/mo).",
-         price_zh="$37/月（年付）", price_en="$37/mo billed yearly", was_zh="$150/月", was_en="$150/mo",
-         caveat_zh="注意：仅首年、年付一次性付清，Max 首年约 $450、续费 $1800/年，续费前务必设提醒；活动至 2027-01-02 08:15 UTC（北京时间 16:15），以结算页为准。",
-         caveat_en="Caveat: first year only, paid yearly upfront. Max is about $450 for year one, then $1,800/yr — set a renewal reminder. Ends Jan 2, 2027, 08:15 UTC; confirm at checkout.",
-         meta_zh="截止 2027-01-02", meta_en="Ends Jan 2, 2027",
-         src="https://aliteq.com/ai-new-year-deals"),
     dict(name="Triplo AI", ends="2027-01-05", cat="productivity", typ="lifetime", score=87,
          badge_zh="一次买断", badge_en="Lifetime", sub_zh="全应用 AI 助手", sub_en="AI Assistant Anywhere",
          why_zh="在任意应用里用快捷键唤出 AI 改写、回复与搜索，可自选模型，适合在多个软件间写作的人。",
@@ -125,7 +98,34 @@ DEALS = [
          caveat_zh="注意：仅新订阅用户、每人一次，年付一次性付清；到期自动续费 $399/年（另加税费），不续请提前取消；2027-02-02 23:59 UTC 前领取。",
          caveat_en="Caveat: new subscribers only, one per person, billed yearly upfront. Auto-renews at $399/yr plus taxes unless cancelled. Claim by Feb 2, 2027, 11:59 pm UTC.",
          meta_zh="截止 2027-02-02", meta_en="Ends Feb 2, 2027",
-         src="https://www.coursera.org/courseraplus?linkId=1058822651"),
+         src="https://www.coursera.org/courseraplus"),
+    dict(name="Brilliant Directories", ends="2027-01-06", cat="office", typ="lifetime", score=90, pick=True,
+         badge_zh="一次买断", badge_en="Lifetime", sub_zh="会员与目录站", sub_en="Membership & Directory Sites",
+         why_zh="2009 年运营至今的会员/目录站平台，托管、CRM、邮件营销与收款一体，913 条评价 4.9 分，是本期评价量最大的一条。",
+         why_en="A membership and directory platform running since 2009 — hosting, CRM, email marketing and payments in one place, rated 4.9/5 from 913 reviews.",
+         price="$89", was_zh="$1,069", was_en="$1,069",
+         caveat_zh="注意：一档限 1 个站点、250 名会员，每月流量 10GB，主题偏旧；厂商官网同类终身计划 $997；「终身」指产品存续期，2027-01-06 23:59（美中时间）截止，60 天退款。",
+         caveat_en="Caveat: tier 1 is 1 site and 250 members with 10GB/mo bandwidth, and themes look dated. The vendor's own lifetime plan is $997. Lifetime means the product's lifetime; ends Jan 6, 2027, 11:59 pm Central, 60-day refund.",
+         meta_zh="截止 2027-01-06", meta_en="Ends Jan 6, 2027",
+         src="https://www.ltdalternative.com/blog/new-year-lifetime-deals/"),
+    dict(name="Letterly", ends="2027-01-07", cat="productivity", typ="lifetime", score=88,
+         badge_zh="一次买断", badge_en="Lifetime", sub_zh="语音听写与笔记", sub_en="Voice Dictation & Notes",
+         why_zh="在任意应用里语音听写并自动整理成文，也能录会议转干净笔记，372 条评价 4.7 分，适合重度口述写作的人。",
+         why_en="Dictate in any app and get clean, formatted text, plus meeting recordings turned into tidy notes. Rated 4.7/5 from 372 reviews.",
+         price="$99", was_zh="$200", was_en="$200",
+         caveat_zh="注意：一码只绑 1 台设备，手机+电脑需 2 码 $198；单次录音最长 90 分钟；「终身」指产品存续期，2027-01-07 23:59（美中时间）截止。",
+         caveat_en="Caveat: one code covers one device — phone plus laptop costs $198. Recordings cap at 90 minutes. Lifetime means the product's lifetime; ends Jan 7, 2027, 11:59 pm Central.",
+         meta_zh="截止 2027-01-07", meta_en="Ends Jan 7, 2027",
+         src="https://www.ltdalternative.com/blog/new-year-lifetime-deals/"),
+    dict(name="OpenArt Pro", ends="2027-01-07", cat="ai", typ="discount", score=86,
+         badge_zh="首年 -35%", badge_en="-35% first year", sub_zh="AI 图像与视频", sub_en="AI Image & Video",
+         why_zh="新年活动年付首年 Pro 折算 $36/月（原 $56/月），每月 24000 积分，适合每周做 AI 视频的创作者。",
+         why_en="New Year sale: Pro billed yearly works out to $36/mo for the first year (was $56/mo) with 24,000 credits a month — for weekly AI video makers.",
+         price_zh="$437/年（首年）", price_en="$437 first year", was_zh="$672/年", was_en="$672/yr",
+         caveat_zh="注意：仅首年、年付一次性付清，第二年起续费 $672/年，续费前务必设提醒；活动至 2027-01-07 23:59（太平洋时间），以结算页为准。",
+         caveat_en="Caveat: first year only, paid yearly upfront; renews at $672/yr — set a reminder. Ends Jan 7, 2027, 11:59 pm Pacific; confirm at checkout.",
+         meta_zh="截止 2027-01-07", meta_en="Ends Jan 7, 2027",
+         src="https://aliteq.com/ai-new-year-deals"),
 ]
 
 def t(d, key, lang):
